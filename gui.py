@@ -4,7 +4,7 @@ from tkinter import ttk, Tk, StringVar, Text, VERTICAL
 import queue
 
 from utils.logger import Logger
-from utils.workday import Workday
+from utils.daytypes import Workday
 from scraper import scrape_from_wfm, copy_to_myhr
 
 class WfmToMyhrGui:
